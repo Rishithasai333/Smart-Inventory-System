@@ -630,6 +630,7 @@ SQLite does not require a separate database driver because `sqlite3` is included
 # 👩‍💻 Author
 
 **Rishitha sai Narasapuram**
+https://github.com/Rishithasai333/Smart-Inventory-System
 
 
 ---
